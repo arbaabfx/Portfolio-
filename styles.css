@@ -277,3 +277,12 @@ body::after{display:none!important}
 .me{height:auto!important;width:min(74vw,400px)!important;max-height:74%!important;object-fit:contain;bottom:7%!important;-webkit-mask-image:linear-gradient(#000 80%,transparent)!important;mask-image:linear-gradient(#000 80%,transparent)!important}
 @media(min-width:860px){.me{width:auto!important;height:84%!important;max-height:none!important;max-width:none!important;bottom:4%!important}}
 @media(max-width:859px){.me{width:min(92vw,440px)!important;max-height:none!important;top:52%!important;bottom:auto!important;transform:translate(-50%,-50%)!important}}
+/* v5.2 – name behind photo, clean cutout */
+h1.hn{position:absolute!important;left:0;right:0;top:calc(92px + 5dvh);z-index:1!important;margin:0;pointer-events:none;font-size:min(21vw,13dvh)}
+.me{width:min(88vw,430px)!important;height:auto!important;max-height:none!important;top:auto!important;bottom:0!important;left:50%!important;transform:translateX(-50%)!important;-webkit-mask-image:linear-gradient(#000 88%,transparent)!important;mask-image:linear-gradient(#000 88%,transparent)!important;z-index:2}
+.pw{z-index:2}
+@media(min-width:860px){h1.hn{top:15dvh;font-size:min(13vw,23dvh)}.me{width:auto!important;height:90%!important;max-width:none!important;bottom:0!important}}
+h1.hn{top:calc(92px + 10dvh);font-size:min(19.5vw,12dvh)}
+.me{filter:grayscale(1) contrast(1.06) brightness(1.02)!important}
+@media(min-width:860px){h1.hn{top:14dvh;font-size:min(8.6vw,20dvh)}}
+.me{-webkit-mask-image:linear-gradient(transparent 0,#000 3.5%,#000 88%,transparent)!important;mask-image:linear-gradient(transparent 0,#000 3.5%,#000 88%,transparent)!important}
