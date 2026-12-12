@@ -286,3 +286,8 @@ h1.hn{top:calc(92px + 10dvh);font-size:min(19.5vw,12dvh)}
 .me{filter:grayscale(1) contrast(1.06) brightness(1.02)!important}
 @media(min-width:860px){h1.hn{top:14dvh;font-size:min(8.6vw,20dvh)}}
 .me{-webkit-mask-image:linear-gradient(transparent 0,#000 3.5%,#000 88%,transparent)!important;mask-image:linear-gradient(transparent 0,#000 3.5%,#000 88%,transparent)!important}
+/* v5.3 – plain dark background like reference */
+.beam,.spot,#hc,.pw::after{display:none!important}
+.hero{background:radial-gradient(60% 34% at 50% 78%,rgba(var(--accr),.10),transparent 72%),#0a0a0a!important}
+.me{filter:grayscale(1) contrast(1.04)!important}
+@media(max-width:859px){h1.hn{top:calc(92px + 7dvh)}.me{width:min(84vw,420px)!important;bottom:5dvh!important;-webkit-mask-image:linear-gradient(transparent 0,#000 3.5%,#000 80%,transparent)!important;mask-image:linear-gradient(transparent 0,#000 3.5%,#000 80%,transparent)!important}}
