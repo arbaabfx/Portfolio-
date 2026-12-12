@@ -273,3 +273,7 @@ body::after{display:none!important}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--ln);border-radius:9px;border:2px solid var(--bg)}::-webkit-scrollbar-thumb:hover{background:var(--gold2)}
 .mn[inert]{pointer-events:none}
 @media(prefers-reduced-motion:reduce){.hd .m2.g i{animation:none;color:var(--gold);-webkit-text-fill-color:currentColor}}
+/* v5.1 – photo size fix (not full screen) */
+.me{height:auto!important;width:min(74vw,400px)!important;max-height:74%!important;object-fit:contain;bottom:7%!important;-webkit-mask-image:linear-gradient(#000 80%,transparent)!important;mask-image:linear-gradient(#000 80%,transparent)!important}
+@media(min-width:860px){.me{width:auto!important;height:84%!important;max-height:none!important;max-width:none!important;bottom:4%!important}}
+@media(max-width:859px){.me{width:min(92vw,440px)!important;max-height:none!important;top:52%!important;bottom:auto!important;transform:translate(-50%,-50%)!important}}
